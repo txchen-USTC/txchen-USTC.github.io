@@ -15,6 +15,10 @@ I have published 10+ first-author papers in top-tier journals and conferences, i
 
 Selected Publications
 ======
+[**AAAI 2027**] Distilling the teacher, conditioned on success: verified-grounded on-policy distillation, **Tianxiang Chen**, Shiyu Li, Zi Ye.
+
+Wuying-Browser-Agent: Real-World Centric Fundamental Long-Horizon Browser Agents, **Tianxiang Chen** etc. [Tech Report, Model applied to Qwen Go!]
+
 [**IEEE TPAMI 2026**] [SPIDER: Multi-Layer Semantic Token Pruning and Adaptive Sub-Layer Skipping in Multimodal Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xU3Ysg0AAAAJ&sortby=pubdate&citation_for_view=xU3Ysg0AAAAJ:mB3voiENLucC), **Tianxiang Chen**, Zhentao Tan, Zi Ye, Yue Wu, Xiaobing Tu, Jinkui Ren, Xiantao Zhang, Tao Gong, Qi Chu, Nenghai Yu, Xipeng Qiu, Jieping Ye. [IF=20.4]
 
 [**IEEE TIP 2026**] [Neural Wave Propagation for Surgical Video Action Recognition: A New Dataset and Baseline](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=xU3Ysg0AAAAJ&sortby=pubdate&citation_for_view=xU3Ysg0AAAAJ:hC7cP41nSMkC), **Tianxiang Chen**, Weibin Wang, Zhentao Tan, Ru Zhou, Yue Wu, Ziyang Wang, Le Lu,  Mingliang Wang, Zi Ye. [IF=15.6]
@@ -26,8 +30,6 @@ Selected Publications
 [**IEEE TMI 2025**] [Zig-rir: Zigzag rwkv-in-rwkv for efficient medical image segmentation](https://ieeexplore.ieee.org/abstract/document/10969076/), **Tianxiang Chen**, Xudong Zhou, Zhentao Tan, Yue Wu, Ziyang Wang, Zi Ye, Tao Gong, Qi Chu, Nenghai Yu, Le Lu. [IF=12.4] [**ESI Highly Cited**]
 
 [**EMNLP Findings 2024**] [Llama SLayer 8B: Shallow Layers Hold the Key to Knowledge Injection](https://arxiv.org/pdf/2410.02330?), **Tianxiang Chen**, Zhentao Tan, Tao Gong, Yue Wu, Qi Chu, Bin Liu, Jieping Ye, Nenghai Yu.
-
-[**IEEE TGRS 2024**] [Mim-istd: Mamba-in-mamba for efficient infrared small target detection](https://ieeexplore.ieee.org/abstract/document/10740056/), **Tianxiang Chen**, Zi Ye, Zhentao Tan, Tao Gong, Yue Wu, Qi Chu, Bin Liu, Nenghai Yu, Jieping Ye. [IF=8.6] [**ESI Highly Cited**]
 
 [**IEEE TGRS 2024**] [FreqODEs: Frequency neural ODE networks for infrared small target detection](https://ieeexplore.ieee.org/abstract/document/10654364/), **Tianxiang Chen**, Zi Ye. [IF=8.6]
 
